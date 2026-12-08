@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Craftwyre Creative — Brand Identity &amp; Design Portfolio by Anvar</title>
+  <meta name="description" content="Craftwyre Creative is the brand identity and visual design portfolio of Anvar." />
+
+  <!-- Typography: Satoshi (Bold) & Manrope (Light) -->
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@700,500&display=swap" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500&display=swap" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="cursor-pill" id="cursor-pill" aria-hidden="true">View Case ↗</div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-mark">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Craftwyre Creative</span>
+      </a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#showreel">Showreel</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact" class="nav-cta" data-contact-trigger>Let’s Talk <span class="btn-arrow">→</span></a></li>
+        </ul>
+      </nav>
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer">
+      <ul>
+        <li><a href="#showreel">Showreel</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact" class="nav-cta" data-contact-trigger>Let’s Talk →</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="hero-eyebrow" data-reveal>Craftwyre Creative · By Anvar</span>
+        <h1 class="hero-title" data-reveal data-delay="70">
+          Distinctive <span class="accent-word">brand identities</span> built to be remembered.
+        </h1>
+        <div class="hero-bottom" data-reveal data-delay="140">
+          <p class="hero-subtitle">
+            A curated portfolio of brand systems, logomarks, and visual direction—crafted with clarity, restraint, and character.
+          </p>
+          <div class="hero-actions">
+            <a href="#work" class="btn-primary">
+              <span>Explore Work</span>
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </a>
+            <a href="#showreel" class="btn-secondary">
+              <span>Watch Showreel</span>
+              <span class="btn-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Promotional Video / Showreel Stage -->
+    <section id="showreel" class="promo-section">
+      <div class="container">
+        <div class="promo-card" data-reveal data-delay="120">
+          <!--
+            To embed your promotional video, replace the .promo-placeholder div below with:
+            <video class="promo-video-el" controls poster="Cover/akr.png" preload="metadata">
+              <source src="promo-video.mp4" type="video/mp4" />
+            </video>
+          -->
+          <div class="promo-placeholder">
+            <span class="promo-badge">Studio Showreel · 2026</span>
+            <button type="button" class="promo-play-btn" aria-label="Play promotional video">▶</button>
+            <h2 class="promo-heading">Craftwyre Creative in Motion</h2>
+            <p class="promo-caption">
+              Space reserved for your promotional video — drop in an <code>.mp4</code> file or YouTube/Vimeo embed anytime.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="work-section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div class="section-title-group">
+            <h2 class="section-title">Selected Work</h2>
+            <span class="section-count" id="project-count"></span>
+          </div>
+          <div class="filter-pills" id="filter-pills" role="tablist" aria-label="Filter projects by category"></div>
+        </div>
+
+        <div class="work-grid is-all" id="work-grid"></div>
+      </div>
+    </section>
+
+    <section id="about" class="about-section">
+      <div class="container about-grid">
+        <div data-reveal>
+          <h2 class="about-heading">Thoughtful design, zero visual clutter.</h2>
+          <p class="about-copy">
+            I’m Anvar, the designer behind Craftwyre Creative. I partner with founders and growing brands to shape visual identities that feel intentional, cohesive, and unmistakable across every touchpoint.
+          </p>
+        </div>
+
+        <ul class="capabilities-list" aria-label="Capabilities" data-reveal data-delay="100">
+          <li>
+            <span>Brand Identity &amp; Guidelines</span>
+            <span>01</span>
+          </li>
+          <li>
+            <span>Logomarks &amp; Wordmarks</span>
+            <span>02</span>
+          </li>
+          <li>
+            <span>Packaging &amp; Print Collateral</span>
+            <span>03</span>
+          </li>
+          <li>
+            <span>Visual Direction &amp; Exploration</span>
+            <span>04</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <div class="contact-box" data-reveal>
+          <div>
+            <span class="contact-eyebrow">Available for New Projects</span>
+            <h2 class="contact-heading">Have a brand in mind? Let’s build it together.</h2>
+          </div>
+          <div class="contact-actions">
+            <a href="mailto:craftwyre@gmail.com" class="btn-primary" data-contact-trigger>
+              <span>Start a Project</span>
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </a>
+            <a href="#work" class="btn-secondary">
+              <span>Explore Work</span>
+              <span class="btn-arrow" aria-hidden="true">↑</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Craftwyre Creative · Designed by Anvar</p>
+      <ul class="footer-socials">
+        <li><a href="https://www.behance.net/" target="_blank" rel="noopener noreferrer">Behance</a></li>
+        <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/projects.js"></script>
+  <script>
+    (function () {
+      // Mobile drawer toggle
+      const menuBtn = document.getElementById('menu-toggle');
+      const drawer = document.getElementById('mobile-drawer');
+      if (menuBtn && drawer) {
+        menuBtn.addEventListener('click', function () {
+          const open = drawer.classList.toggle('is-open');
+          menuBtn.setAttribute('aria-expanded', String(open));
+          menuBtn.textContent = open ? '✕' : '☰';
+        });
+        drawer.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            drawer.classList.remove('is-open');
+            menuBtn.setAttribute('aria-expanded', 'false');
+            menuBtn.textContent = '☰';
+          });
+        });
+      }
+
+      // Render editorial 2 + 3 cover gallery + category filters
+      const grid = document.getElementById('work-grid');
+      const countEl = document.getElementById('project-count');
+      const pillsEl = document.getElementById('filter-pills');
+      const projects = window.PROJECTS || [];
+
+      const categories = ['All'].concat(
+        projects.map(function (p) { return p.category; }).filter(function (v, i, a) { return a.indexOf(v) === i; })
+      );
+
+      let activeCategory = 'All';
+
+      function renderProjects(animateImmediately) {
+        const isAll = activeCategory === 'All';
+        grid.classList.toggle('is-all', isAll);
+
+        const filtered = isAll
+          ? projects
+          : projects.filter(function (p) { return p.category === activeCategory; });
+
+        countEl.textContent = String(filtered.length).padStart(2, '0') + ' Projects';
+
+        grid.innerHTML = filtered.map(function (project, idx) {
+          const num = String(idx + 1).padStart(2, '0');
+          const delay = (idx % 3) * 90;
+          return (
+            '<a class="project-card" href="project.html?id=' + encodeURIComponent(project.id) + '">' +
+              '<div class="project-cover-wrap" data-curtain data-delay="' + delay + '">' +
+                '<img src="' + project.cover + '" alt="' + project.title + ' — ' + project.category + '" loading="lazy" />' +
+              '</div>' +
+              '<div class="project-meta">' +
+                '<div class="project-title-row">' +
+                  '<span class="project-num">' + num + '</span>' +
+                  '<h3 class="project-name">' + project.title + '</h3>' +
+                '</div>' +
+                '<span class="project-category">' + project.category + '</span>' +
+              '</div>' +
+            '</a>'
+          );
+        }).join('');
+
+        if (animateImmediately) {
+          grid.querySelectorAll('[data-curtain]').forEach(function (el) {
+            requestAnimationFrame(function () { el.classList.add('is-visible'); });
+          });
+        }
+      }
+
+      pillsEl.innerHTML = categories.map(function (cat) {
+        return '<button type="button" class="filter-pill' + (cat === activeCategory ? ' is-active' : '') + '" data-cat="' + cat + '">' + cat + '</button>';
+      }).join('');
+
+      pillsEl.addEventListener('click', function (e) {
+        const btn = e.target.closest('.filter-pill');
+        if (!btn) return;
+        activeCategory = btn.getAttribute('data-cat');
+        pillsEl.querySelectorAll('.filter-pill').forEach(function (b) {
+          b.classList.toggle('is-active', b === btn);
+        });
+        renderProjects(true);
+      });
+
+      renderProjects(false);
+    })();
+  </script>
+  <script src="js/animations.js"></script>
+  <script src="js/contact-modal.js"></script>
+</body>
+</html>
